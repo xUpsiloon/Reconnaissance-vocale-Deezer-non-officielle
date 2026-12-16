@@ -1,4 +1,4 @@
-# Reconnaisance vocale Deezer - Projet personnel de Marceau CRANDAL KABBANI m.zeldacyrano@gmail.com
+# Reconnaisance vocale Deezer - Projet personnel de Marceau CRANDAL KABBANI marceauck@proton.me
 Cette application fonctionne uniquement sur Windows
 
 L'application pour PC Deezer est necessaire
